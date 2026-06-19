@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Kami | Isonan Production</title>
+  <meta name="description" content="Koleksi karya kreatif pilihan Isonan Production untuk solusi branding, logo, kemasan produk, dan merchandise eksklusif korporat." />
+  
+  <!-- Google Fonts & Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+  
+  <!-- Custom Vanilla CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  
+  <!-- Core JavaScript -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- TopAppBar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo-section">
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Buka Menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <a href="index.html" class="brand-logo">Isonan Production</a>
+      </div>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link active">Portfolio</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="about.html#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="search-btn" aria-label="Cari">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="nav-drawer" id="nav-drawer">
+    <div class="drawer-header">
+      <span class="drawer-title">Isonan Menu</span>
+      <button class="drawer-close-btn" id="close-drawer" aria-label="Tutup Menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="drawer-link">
+        <span class="material-symbols-outlined">home</span>
+        <span>Home</span>
+      </a>
+      <a href="services.html" class="drawer-link">
+        <span class="material-symbols-outlined">settings_suggest</span>
+        <span>Services</span>
+      </a>
+      <a href="portfolio.html" class="drawer-link active">
+        <span class="material-symbols-outlined">auto_awesome</span>
+        <span>Portfolio</span>
+      </a>
+      <a href="about.html" class="drawer-link">
+        <span class="material-symbols-outlined">info</span>
+        <span>About Us</span>
+      </a>
+      <a href="about.html#contact" class="drawer-link">
+        <span class="material-symbols-outlined">chat</span>
+        <span>Contact</span>
+      </a>
+    </nav>
+  </aside>
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Main Content -->
+  <main style="padding-top: 100px; padding-bottom: 80px;">
+    
+    <!-- Hero / Intro Header -->
+    <section class="container" style="margin-bottom: 48px; text-align: center;">
+      <span class="badge">Karya Kami</span>
+      <h1 style="margin-top: 16px; margin-bottom: 16px;">Portofolio Kami</h1>
+      <p class="text-lead" style="max-width: 650px; margin-left: auto; margin-right: auto;">
+        Kumpulan karya kreatif pilihan yang kami bangun dengan dedikasi tinggi untuk membantu pertumbuhan bisnis dan memperkuat brand image klien kami.
+      </p>
+    </section>
+
+    <!-- Portfolio Gallery Area -->
+    <section class="container">
+      <!-- Filter Tabs -->
+      <div class="portfolio-filters">
+        <button class="filter-btn filter-active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="desain">Desain</button>
+        <button class="filter-btn" data-filter="kemasan">Kemasan</button>
+        <button class="filter-btn" data-filter="merchandise">Merchandise</button>
+      </div>
+
+      <!-- Items Grid -->
+      <div class="portfolio-grid" id="portfolio-container">
+        
+        <!-- Item 1: Desain -->
+        <div class="portfolio-item" data-category="desain">
+          <div class="portfolio-item-img">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuiD5K08F_WT7Ky6FKuxuxiT4XkobMeIZB1jzHxctjs0jTmUf7QhaWBjb-fAQ-lq-lCP6yaAUUQ03NICdRqbp_HumUFF2rwP1MyL4b6fkBV-6Q2Plors3RqdwwpZblvGym4gRYNFmLvx53PoZKpy5xR2LWTU2ZtJLEl6kcRdjPv7mY6u9OahLpkY751ZDp-XkyCG0z5ou0-bi3mDG3xX31XG3Cgwozl7CKujgDzRgbm_pqcjGM6ulICD1k-91bNqG2VTG8-R1-KY4" alt="Corporate branding elements Lumina Coffee" />
+          </div>
+          <div class="portfolio-item-content">
+            <span class="portfolio-item-cat">Desain Grafis</span>
+            <h3>Brand Identity "Lumina Coffee"</h3>
+            <p>Pengembangan identitas visual menyeluruh untuk kedai kopi modern, meliputi logo, warna brand, dan aset media sosial.</p>
+          </div>
+        </div>
+
+        <!-- Item 2: Kemasan -->
+        <div class="portfolio-item" data-category="kemasan">
+          <div class="portfolio-item-img">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOPWi8mZdrzciIfWn-wMdess3FsRUFdhQcey9NnbDxYe1kineRXJVifqaFCxQ_AR7JuP_LfvhMWGAZ0WlV-999b2ca8Rio1Sm9MzTP8kIe1ccrHV9uYEmck7H7gBLuPn2vVlV5SDkRsGtTI9wu9FTg2WMgMYYRflQBGEZH7LZOKBYmb4otj_Zmp0ezhmeIR-GdW0zHiCqdHbQKvBXUfyewuijNRFmMArldF9gY39CMAuryrPQwOJaSp505H3xX0q-RnX_pIxMfqnc" alt="Eco friendly snack bites product packaging box layout" />
+          </div>
+          <div class="portfolio-item-content">
+            <span class="portfolio-item-cat">Kemasan</span>
+            <h3>Eco-Packaging Snack Bites</h3>
+            <p>Solusi kemasan ramah lingkungan berbahan kraft daur ulang dengan desain minimalis untuk produk UMKM unggulan.</p>
+          </div>
+        </div>
+
+        <!-- Item 3: Merchandise -->
+        <div class="portfolio-item" data-category="merchandise">
+          <div class="portfolio-item-img">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCQaYadMHw6jPdJ5ixoxxGi-O7tzTlzSZD8CwGvnunmRCBQqbsjHu6pDrGsfX5FiiNaZtoMCVk1ADH2hUjDcS4y_V29Vz5jiCNtuaC3eQfU4ps7WiVoVRYypxJN026YEGPksARkUELKRuSFoYctL1x_Tw93hwYk-HHDdSTRvg6zVR70uspJR32yRQQxfAXgajaP30Jxe8fzPaUXa5L2phASHQFzGgw03u6JdePFPxfLHqGmSR3hFvhApLvvSGAQJYCtt2ofKidAWY" alt="Premium corporate kits hoodies notebooks with logo" />
+          </div>
+          <div class="portfolio-item-content">
+            <span class="portfolio-item-cat">Merchandise</span>
+            <h3>Corp-Kits Tech Innovations</h3>
+            <p>Produksi merchandise eksklusif meliputi kaos hoodie premium, notebook kulit emboss, dan gift box untuk kebutuhan korporasi.</p>
+          </div>
+        </div>
+
+        <!-- Item 4: Desain -->
+        <div class="portfolio-item" data-category="desain">
+          <div class="portfolio-item-img">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwkbdMdTkpP826R7cHHTcVSBxDPSZa22B0HuNW1yMkqal7KgtWrJyPuHyOnOcZtKPk7tLAMHdPLbmD-3RMh7EezGJMKHhK_-yDb8j2QewKcR3eWBFW2Twp0wb36yfAMmByn86ygjSeoIQhsiaCF87jnhZ-YA9pCbQ3-zEYMG67z9JDPt4Ot1eOTi-fJ3phao-180EDD6iFxpD_TBXvdTheyNkIwH_2XZK-pHgVCQG08MbyTBARihYdxj8SPmBUhg7Kb-Ky_BLHsDE" alt="Edu platform web user interface design grid mockup" />
+          </div>
+          <div class="portfolio-item-content">
+            <span class="portfolio-item-cat">Desain</span>
+            <h3>Website UI/UX Edu-Platform</h3>
+            <p>Perancangan antarmuka pengguna yang intuitif, bersih, dan ramah pengguna untuk platform pembelajaran digital modern.</p>
+          </div>
+        </div>
+
+        <!-- Item 5: Kemasan -->
+        <div class="portfolio-item" data-category="kemasan">
+          <div class="portfolio-item-img">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4bcZe53UmrzZ5tJ-UnpIJHB-dDdivyZvJIGZEauLGMx0TooV55hTiqfKBaMEivYI6VKdw4DWfCg05m-2X9AtkFOD-DmnpezZLwdm9gzFlMBO0o1bhLqZYRyf5C_RQMMWzbVTDySz7UpZjHD_gDpxaojQ7iEvT6p-6YL9PbJ7IoAs2FbXh-9l98zBv90iKvgX9u56LjEHXHtFIkERiPZzHy3WdN8_HvyH5rOZtCOYB2VNCq-zGKFCPzBPfFGBan7kq657AA5_vAww" alt="Premium luxury fragrance bottle and box set" />
+          </div>
+          <div class="portfolio-item-content">
+            <span class="portfolio-item-cat">Kemasan</span>
+            <h3>Luxury Fragrance Series</h3>
+            <p>Desain kemasan parfum mewah bermotif hot-stamping foil emas pada wadah navy doff untuk seri terbatas parfum lokal.</p>
+          </div>
+        </div>
+
+        <!-- Item 6: Merchandise -->
+        <div class="portfolio-item" data-category="merchandise">
+          <div class="portfolio-item-img">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1hNMHZKA1sdArgebVhthnVjTW4IM-sB--lk4aAv1WzupiItYJMVZhU6oBSu3ri-REvnxXvEJN8-NP0bM5PSpGjrfJHWm-1u5ZYX1rExj68YiQNz1N-E93vkGaMNkM9Ycz-LHaCm4gQTElMSqFyR8BGlwz-8Bngp8RYL2rMkCkQ_F8DaMovobmtoIp32e7-sujOK7iUB_i_CMH-U2ZnkW793o8I_ecfR6_RG2w0zILNUgx7S9sgYdXGuNnPWHaM9wUqyWRT22p2kI" alt="Film festival event promotional kits layout" />
+          </div>
+          <div class="portfolio-item-content">
+            <span class="portfolio-item-cat">Merchandise</span>
+            <h3>Event Kit Film Festival</h3>
+            <p>Paket promosi komprehensif berupa id-card, lanyard kustom, poster, serta merchandise khusus festival film nasional.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Bottom CTA Panel -->
+    <section class="container" style="margin-top: 80px;">
+      <div class="cta-banner" style="background-color: var(--color-primary);">
+        <h2 style="color: var(--color-text-white);">Punya Proyek Menarik Lainnya?</h2>
+        <p style="color: #94A3B8; max-width: 600px; margin-left: auto; margin-right: auto;">
+          Mari bekerja sama mewujudkan ide kreatif Anda menjadi kenyataan visual yang bernilai jual tinggi. Tim kami siap membantu pengerjaan Anda.
+        </p>
+        <div class="d-flex justify-center flex-wrap gap-md" style="margin-top: 32px;">
+          <a href="about.html#contact" class="btn btn-primary">Konsultasi Sekarang</a>
+          <a href="services.html" class="btn btn-outline">Lihat Layanan Kami</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <h3>Isonan Production</h3>
+        <p>Partner kreatif profesional untuk solusi branding, desain grafis, dan produksi kemasan berkualitas tinggi di Karanganyar, Jawa Tengah.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="Website">
+            <span class="material-symbols-outlined" style="font-size: 20px;">public</span>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Share">
+            <span class="material-symbols-outlined" style="font-size: 20px;">share</span>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-links-grid">
+        <div class="footer-link-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="services.html">Graphic Design</a></li>
+            <li><a href="services.html">Packaging Design</a></li>
+            <li><a href="services.html">Stickers & Labels</a></li>
+            <li><a href="services.html">Corporate Merchandise</a></li>
+          </ul>
+        </div>
+        <div class="footer-link-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html#contact">Hubungi Kami</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>© 2024 Isonan Production. All rights reserved. Karanganyar, Jawa Tengah.</p>
+    </div>
+  </footer>
+
+  <!-- Floating FAB Buttons -->
+  <div class="floating-actions">
+    <!-- Scroll To Top -->
+    <button class="fab fab-backtop" id="scroll-top" aria-label="Kembali ke Atas">
+      <span class="material-symbols-outlined">arrow_upward</span>
+    </button>
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/6285728487779" class="fab fab-whatsapp" target="_blank" aria-label="Hubungi WhatsApp Kami">
+      <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+    </a>
+  </div>
+
+</body>
+</html>

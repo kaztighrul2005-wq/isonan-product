@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tentang Kami & Kontak | Isonan Production</title>
+  <meta name="description" content="Pelajari visi misi Isonan Production serta hubungi kami untuk pengerjaan proyek desain, cetak label, kemasan dan merchandise di Karanganyar." />
+  
+  <!-- Google Fonts & Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+  
+  <!-- Custom Vanilla CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+  
+  <!-- Core JavaScript -->
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <!-- TopAppBar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo-section">
+        <button class="menu-toggle-btn" id="menu-toggle" aria-label="Buka Menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <a href="index.html" class="brand-logo">Isonan Production</a>
+      </div>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="about.html" class="nav-link active">About Us</a>
+        <a href="about.html#contact" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="search-btn" aria-label="Cari">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <aside class="nav-drawer" id="nav-drawer">
+    <div class="drawer-header">
+      <span class="drawer-title">Isonan Menu</span>
+      <button class="drawer-close-btn" id="close-drawer" aria-label="Tutup Menu">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="drawer-links">
+      <a href="index.html" class="drawer-link">
+        <span class="material-symbols-outlined">home</span>
+        <span>Home</span>
+      </a>
+      <a href="services.html" class="drawer-link">
+        <span class="material-symbols-outlined">settings_suggest</span>
+        <span>Services</span>
+      </a>
+      <a href="portfolio.html" class="drawer-link">
+        <span class="material-symbols-outlined">auto_awesome</span>
+        <span>Portfolio</span>
+      </a>
+      <a href="about.html" class="drawer-link active">
+        <span class="material-symbols-outlined">info</span>
+        <span>About Us</span>
+      </a>
+      <a href="about.html#contact" class="drawer-link">
+        <span class="material-symbols-outlined">chat</span>
+        <span>Contact</span>
+      </a>
+    </nav>
+  </aside>
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Main Content -->
+  <main style="padding-top: 100px; padding-bottom: 80px;">
+    
+    <!-- Hero / Story Section -->
+    <section class="container" style="margin-bottom: 80px;">
+      <div style="background-color: var(--color-surface-white); border-radius: var(--radius-xl); border: 1px solid var(--color-surface-container); box-shadow: var(--shadow-sm); padding: 40px; display: grid; grid-template-columns: 1fr; gap: 48px; align-items: center;">
+        
+        <!-- Large screen grid layout -->
+        <style>
+          @media (min-width: 1024px) {
+            .story-grid {
+              grid-template-columns: 1.1fr 0.9fr !important;
+              padding: 48px !important;
+            }
+            .story-img-col {
+              order: 2 !important;
+            }
+            .story-text-col {
+              order: 1 !important;
+            }
+          }
+        </style>
+        
+        <div class="story-grid" style="display: grid; grid-template-columns: 1fr; gap: 48px; align-items: center;">
+          <div class="story-text-col" style="display: flex; flex-direction: column; gap: 16px;">
+            <span class="badge badge-accent">Kisah Kami</span>
+            <h1 style="color: var(--color-primary); line-height: 1.25; margin-bottom: 12px;">Membangun Kreativitas dari Jantung Karanganyar.</h1>
+            <p class="text-muted text-lead" style="line-height: 1.7; margin-bottom: 24px;">
+              Isonan Production lahir dari semangat kolektif untuk memberdayakan UMKM dan brand lokal melalui visual yang bermakna. Sejak awal perjalanan kami di Jawa Tengah, kami percaya bahwa setiap ide besar layak mendapatkan panggung yang megah melalui produksi kreatif yang terstruktur dan berkualitas tinggi.
+            </p>
+            <div class="d-flex flex-wrap gap-md">
+              <a href="portfolio.html" class="btn btn-primary">Lihat Karya Kami</a>
+              <a href="#contact" class="btn btn-outline-dark">Hubungi Kami</a>
+            </div>
+          </div>
+          
+          <div class="story-img-col" style="position: relative; aspect-ratio: 1; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--creative-glow);">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfXnSy6_bey_OobWVpP-OviSkesG0SvhoqMn39MOzKCc5deiUNtabg9pgAARgBGiiv_NFXIs2WsIHkPgiq8rKqjrPDDC7P6sXSZe4ZH-EVsHnC5E1sc4PBRN3-lLYtFbaBa9NCdVVu_flXwHmVoZutyh3_dmGK7KO4RVpnMR-fEq4DI_B4r4DbukeFQtoU9VZxiFge26ADQTTZJTA7E5oHE07UVJANuAIZMDdaldQR-T_apSH77V5rMxwVFJ8-5yBTPeJHiPwvYZk" alt="Creative team collaborating on media branding in studio" style="width: 100%; height: 100%; object-fit: cover;" />
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Company Philosophy (Visi, Misi, Nilai) -->
+    <section class="container" style="margin-bottom: 80px;">
+      <h2 style="margin-bottom: 32px; text-align: center;">Filosofi Perusahaan</h2>
+      <div class="d-grid grid-cols-3 gap-lg">
+        
+        <!-- Visi Card -->
+        <div class="usp-card card-emerald">
+          <div class="usp-icon-box">
+            <span class="material-symbols-outlined">visibility</span>
+          </div>
+          <h3>Visi</h3>
+          <p>Menjadi mitra produksi kreatif terpercaya yang mampu mentransformasi potensi UMKM Indonesia menjadi standar global melalui inovasi visual.</p>
+        </div>
+        
+        <!-- Misi Card (Dark Themed Accent) -->
+        <div class="usp-card card-navy" style="background-color: var(--color-primary); color: var(--color-text-white); border-color: var(--color-primary);">
+          <div class="usp-icon-box" style="background-color: var(--color-secondary); color: var(--color-text-white);">
+            <span class="material-symbols-outlined">rocket_launch</span>
+          </div>
+          <h3 style="color: var(--color-text-white);">Misi</h3>
+          <ul class="bullet-list" style="margin-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+            <li style="font-size: 0.9375rem; color: #94A3B8;">Memberikan solusi produksi berkualitas dengan harga yang bersahabat.</li>
+            <li style="font-size: 0.9375rem; color: #94A3B8;">Mengedukasi brand lokal tentang pentingnya memiliki identitas visual kuat.</li>
+            <li style="font-size: 0.9375rem; color: #94A3B8;">Memberikan dampak positif yang berkelanjutan bagi komunitas kreatif lokal.</li>
+          </ul>
+        </div>
+        
+        <!-- Nilai Card -->
+        <div class="usp-card card-emerald">
+          <div class="usp-icon-box">
+            <span class="material-symbols-outlined">star</span>
+          </div>
+          <h3>Nilai Kami</h3>
+          <p>Integritas dalam menepati janji, presisi dalam setiap pengerjaan eksekusi, serta keberanian dalam berinovasi adalah landasan utama pengerjaan kami.</p>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Contact & Map Form Section -->
+    <section class="container" id="contact">
+      <div class="contact-grid">
+        
+        <!-- Contact Info Side Panel -->
+        <div class="contact-info-panel">
+          <h2>Hubungi Kami</h2>
+          <p>Siap untuk memulai proyek luar biasa berikutnya? Kami hadir untuk mendengarkan kebutuhan visual brand Anda.</p>
+          
+          <div class="contact-info-list">
+            <!-- Item 1 -->
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <span class="material-symbols-outlined">location_on</span>
+              </div>
+              <div class="contact-info-text">
+                <h4>Alamat Kantor</h4>
+                <p>Karanganyar, Jawa Tengah, Indonesia. 57711</p>
+              </div>
+            </div>
+            
+            <!-- Item 2 -->
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <span class="material-symbols-outlined">call</span>
+              </div>
+              <div class="contact-info-text">
+                <h4>WhatsApp</h4>
+                <a href="https://wa.me/6285728487779" target="_blank">0857-2848-7779</a>
+              </div>
+            </div>
+            
+            <!-- Item 3 -->
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <span class="material-symbols-outlined">mail</span>
+              </div>
+              <div class="contact-info-text">
+                <h4>Email Resmi</h4>
+                <a href="mailto:hello@isonan.com">hello@isonan.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Side Panel -->
+        <div class="contact-form-panel">
+          <form novalidate>
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="full-name">Nama Lengkap</label>
+                <input type="text" id="full-name" placeholder="Masukkan nama Anda" required />
+              </div>
+              <div class="form-group">
+                <label for="email-address">Alamat Email</label>
+                <input type="email" id="email-address" placeholder="nama@email.com" required />
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="service-select">Pilih Kebutuhan Layanan</label>
+              <select id="service-select">
+                <option value="Visual Identity & Logo">Desain Grafis (Logo / Feed)</option>
+                <option value="Sticker & Label Produk">Sticker & Label Produk</option>
+                <option value="Custom Packaging Box">Desain & Cetak Kemasan</option>
+                <option value="Merchandise Kustom">Merchandise & Souvenir</option>
+                <option value="Promotional Print Banner">Banner & Promosi Cetak</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message-text">Pesan Anda</label>
+              <textarea id="message-text" rows="5" placeholder="Ceritakan ide, brief, atau pertanyaan Anda..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px;">Kirim Pesan Sekarang</button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Stylized Map Section -->
+    <section class="container" style="margin-top: 64px;">
+      <div class="map-container">
+        <div class="map-placeholder-bg">
+          <div class="map-placeholder-info">
+            <span class="material-symbols-outlined">map</span>
+            <h3 style="margin-bottom: 8px;">Temukan Kami di Karanganyar</h3>
+            <p class="text-muted">Klik untuk membuka lokasi langsung di Google Maps</p>
+          </div>
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQATzl8kL9rNhQuDfMQZP_Sw08foLB7lXzWOshkdyb1y1TwHF5HRRTgbjfhLgxPhXUoUQSAqvlF41xiDtPEMLrBr0HgZf0iDs1rShNcB_Mfi1TrLrCFyq-sJ6k_RG6DXtTL0CNIglf-zjIrP-aPApq3MezseFeMdiJDYTr30UsWG4PeTwuQPVx0i8eBuCQkhBj0aFjxrLlZnB4XlcS94V9vPOqrdXLkgI3E0APTAjOYL5QelN_zy3M3cII01e2PyNCM6Y2kYpV2-s" alt="Karanganyar location architectural layout map styling illustration" class="map-img" />
+        </div>
+        <a href="https://maps.google.com/?q=Karanganyar,Jawa+Tengah" target="_blank" class="map-link" aria-label="Open Office Location in Google Maps"></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <h3>Isonan Production</h3>
+        <p>Partner kreatif profesional untuk solusi branding, desain grafis, dan produksi kemasan berkualitas tinggi di Karanganyar, Jawa Tengah.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="Website">
+            <span class="material-symbols-outlined" style="font-size: 20px;">public</span>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Share">
+            <span class="material-symbols-outlined" style="font-size: 20px;">share</span>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-links-grid">
+        <div class="footer-link-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="services.html">Graphic Design</a></li>
+            <li><a href="services.html">Packaging Design</a></li>
+            <li><a href="services.html">Stickers & Labels</a></li>
+            <li><a href="services.html">Corporate Merchandise</a></li>
+          </ul>
+        </div>
+        <div class="footer-link-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html#contact">Hubungi Kami</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p>© 2024 Isonan Production. All rights reserved. Karanganyar, Jawa Tengah.</p>
+    </div>
+  </footer>
+
+  <!-- Floating FAB Buttons -->
+  <div class="floating-actions">
+    <!-- Scroll To Top -->
+    <button class="fab fab-backtop" id="scroll-top" aria-label="Kembali ke Atas">
+      <span class="material-symbols-outlined">arrow_upward</span>
+    </button>
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/6285728487779" class="fab fab-whatsapp" target="_blank" aria-label="Hubungi WhatsApp Kami">
+      <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">chat</span>
+    </a>
+  </div>
+
+</body>
+</html>
